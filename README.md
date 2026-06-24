@@ -13,9 +13,8 @@
 
 | Information | Details |
 |------------|---------|
-| Name | Your Name |
-| NIM | Your NIM |
-| Class | Your Class |
+| Name | Fadhilah Dwi Istiani |
+| NIM | 1103223141 |
 | Course | Machine Learning |
 | Assignment | Final Examination (UAS) |
 
