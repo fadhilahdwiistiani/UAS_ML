@@ -44,10 +44,7 @@ UAS_ML/
 
 ├── Fraud_Detection.ipynb
 ├── Song_Year_Prediction.ipynb
-├── train_transaction.csv
-├── midterm-regresi-dataset.csv
 ├── README.md
-└── requirements.txt
 ```
 
 ---
