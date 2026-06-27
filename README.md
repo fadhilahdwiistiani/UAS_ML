@@ -1,4 +1,4 @@
-# 🚀 UAS Machine Learning & Deep Learning
+# 🚀 UAS Machine Learning
 ### Hands-On End-to-End Models: Classification & Regression
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
